@@ -27,9 +27,9 @@ Active branch: `cleanup/nextjs-migration`. Work is committed in small steps; no 
 
 These values were committed in the past. `.gitignore` cannot remove them from history. Since history is intentionally untouched, **change every one of them at the provider**:
 
-1. **Gmail account `jhonrey.loreno77@gmail.com`** — disable/rotate all app passwords for this account.
-   - App password `vfuqkzcjjvwvrpzl` (also committed spaced as `vfuq kzcj jvwv rpzl`) in `mail_config.php`. Found in commits `758f978`, `bfe196b`, `28283f8`.
-   - App password `rxlk ojvq mxxa ybgf` in `backend/send_attendance_summary.php`. Found in commits `bfe196b`, `28283f8`.
+1. **Former Gmail sender account** — disable/rotate all app passwords that were used by the legacy mail scripts. The account address and app-password values are intentionally redacted from this working copy; they remain in git history and must be treated as compromised.
+   - First app password: committed in `mail_config.php` (see commits `758f978`, `bfe196b`, `28283f8`).
+   - Second app password: committed in `backend/send_attendance_summary.php` (see commits `bfe196b`, `28283f8`).
 2. **MariaDB `root` account with empty password** — the DB credentials committed were `root` / `""` in `backend/db.php` (and `db_check.php`) across commits `a9c0de9`, `c6e7f8f`, `1eb28d8`, `28283f8`. If this database is reachable from anything other than your own machine, set a password for `root` or create a dedicated app user.
 3. **Password hashes + personal data in SQL dumps** — `labguard.sql`, `labguard (2).sql`, `labguard (4).sql`, and `backend/school_attendance.sql` contain bcrypt password hashes, student/professor emails, names, RFID tags, and photo filenames. They are now untracked but remain in history. If these accounts reuse passwords elsewhere, force resets. If the repo was ever public, consider the user data exposed.
 

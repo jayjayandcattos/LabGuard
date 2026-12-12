@@ -6,6 +6,7 @@
 [![Prisma](https://img.shields.io/badge/Prisma-ORM-5C3EE8?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io/)
 [![MariaDB](https://img.shields.io/badge/MySQL-MariaDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 > **Current application:** the Next.js app in `app/`, `components/`, `lib/`, and `prisma/`.
 > The original PHP implementation is preserved for reference in the gitignored `legacy/` folder.
@@ -342,6 +343,12 @@ LabGuard sends attendance summaries via SMTP through `/api/attendance/summary`.
 
 ## 📜 License
 
-This project is developed for institutional and academic computer laboratory management. All rights reserved.
+LabGuard is licensed under the [MIT License](LICENSE). Copyright (c) 2026 LabGuard contributors.
+
+This license covers the original LabGuard source in this repository. Third-party
+dependencies and bundled assets remain under their own licenses. Real credentials,
+SQL dumps, logs, uploaded photos, and the legacy PHP reference app are gitignored
+and are not part of the published source. If you deploy or fork LabGuard, keep real
+data and secrets out of git.
 
 
