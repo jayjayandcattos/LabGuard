@@ -10,7 +10,6 @@
 
 > **Current application:** the Next.js app in `app/`, `components/`, `lib/`, and `prisma/`.
 > The original PHP implementation is preserved for reference in the gitignored `legacy/` folder.
-> See `PROGRESS.md` for migration status and outstanding decisions.
 
 ---
 
@@ -245,7 +244,6 @@ LabGuard/
 ├── app/fonts/                  # DigitalNumbers font used by the kiosk clock
 ├── uploads/                    # User photos (gitignored, personal data)
 ├── .env.example                # Environment variable template (placeholders only)
-├── PROGRESS.md                 # Migration status, run instructions, rotation list
 └── readme.md                   # This document
 ```
 
@@ -302,7 +300,7 @@ The physical RFID scanner is currently unavailable. With `DEMO_TAP_ENABLED=true`
 the kiosk shows a picker of registered students/professors and the ID circle
 becomes clickable — choose a person and click the circle to simulate a tap
 through the real `/api/tap` state machine. Disable/remove this once the scanner
-works. See `PROGRESS.md`.
+works again.
 
 ---
 
